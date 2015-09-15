@@ -9,7 +9,10 @@ https://yadi.sk/d/LpUKArG8j7RbX
 https://yadi.sk/d/qiZMf0S9j7Rss
 
 ## Текущий код (Wordpress)
-https://github.com/gorod-mechty/gorod-mechty-wordpress (нужно разобраться с ветками).
+https://github.com/gorod-mechty/gorod-mechty-wordpress
+* в мастере вроде статичная БЭМ-верстка
+* в php — тема для WP
+* остальные ветки скорее всего бесполезны
 
 # Разделы
 ## Главная (/)

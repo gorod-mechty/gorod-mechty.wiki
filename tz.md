@@ -12,10 +12,18 @@ https://yadi.sk/d/qiZMf0S9j7Rss
 https://github.com/gorod-mechty/gorod-mechty-wordpress (нужно разобраться с ветками).
 
 # Разделы
+## Главная (/)
+Вид как сейчас: http://gorod-mechty.org/
+Обсудить как хранить данные для страницы.
+
 ## О фонде (/fund)
 Данные лежат в `content/fund.ru.md`. Обычный .md файл.
 
 Содержимое взять со страниц http://gorod-mechty.org/fund и http://gorod-mechty.org/fund/director, сделать из этого одну страницу.
+
+## Проекты (/projects)
+http://gorod-mechty.org/projects
+TODO: обсудить как хранить данные о проектах
 
 ## Новости (/news)
 Данные новостей лежат в `content/news` в файлах `yyyy-mm-dd.ru.md`, каждый файл содержит одну новость и метаданные: `title, date, project-id (optional)` (можно для этого использовать https://github.com/jaydson/marked-metadata, если нет чего-то лучшего).
@@ -29,6 +37,10 @@ http://gorod-mechty.org/novosti/v-detskom-parke-simferopolya-volontery-vysadili-
 Данные лежат в `content/partners.ru.md`. Обычный .md файл. Если будет жать — позже переделаем на json формат для описания партнёров.
 
 http://gorod-mechty.org/partners
+
+## Деньги (/cashflow)
+http://gorod-mechty.org/money
+TODO: обсудить как хранить данные о деньгах и как показывать, сейчас не нравится вид таблицы
 
 ## Контакты (/contacts)
 Данные лежат в `content/contacts.ru.md`. Обычный .md файл (или лучше сделать bemjson?)

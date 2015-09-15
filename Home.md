@@ -1,1 +1,1 @@
-Welcome to the gorod-mechty wiki!
+[Ужасающие подробности](internals)

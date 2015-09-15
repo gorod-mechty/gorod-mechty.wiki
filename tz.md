@@ -9,7 +9,7 @@ https://yadi.sk/d/LpUKArG8j7RbX
 https://yadi.sk/d/qiZMf0S9j7Rss
 
 ## Текущий код (Wordpress)
-TODO: tadatuta@
+https://github.com/gorod-mechty/gorod-mechty-wordpress (нужно разобраться с ветками).
 
 # Разделы
 ## О фонде (/fund)
